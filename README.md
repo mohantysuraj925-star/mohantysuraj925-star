@@ -1,6 +1,6 @@
 
 # Portfolio_setup
-=======
+
 <div align="center">
   <img src="https://github.com/mohantysuraj925-star.png" width="160" style="border-radius: 50%; box-shadow: 0px 0px 15px #000; border: 4px solid #fff;" />
 </div>
