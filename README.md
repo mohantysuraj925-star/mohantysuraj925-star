@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Portfolio_setup
 =======
 <div align="center">
@@ -78,4 +78,4 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohantysuraj925-star&label=Profile%20Visits&color=0e75b6&style=for-the-badge" />
 </p>
->>>>>>> 1bb6aaac85592ddd326a6d430ef0d41f95f3cb1d
+
