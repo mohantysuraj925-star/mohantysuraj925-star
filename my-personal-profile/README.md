@@ -1,6 +1,6 @@
-<<<<<<< HEAD
+
 # Portfolio_setup
-=======
+
 <div align="center">
   <img src="https://github.com/mohantysuraj925-star.png" width="160" style="border-radius: 50%; box-shadow: 0px 0px 15px #000; border: 4px solid #fff;" />
 </div>
@@ -78,4 +78,4 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohantysuraj925-star&label=Profile%20Visits&color=0e75b6&style=for-the-badge" />
 </p>
->>>>>>> 1bb6aaac85592ddd326a6d430ef0d41f95f3cb1d
+
