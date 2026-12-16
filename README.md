@@ -112,6 +112,7 @@
 | **SK AI** | Advanced web-based assistant workspace | `HTML` `CSS` `JS` | 🟡 Active Development |
 | **Coffee House Fullstack** | Full-stack Web Application Layout | `JavaScript` `HTML` | 🟢 Completed |
 | **Green Earth Project** | Environmental Awareness Portal | `React` `JavaScript` | 🟢 Completed |
+| ** GARUDA AI** | 🟡 Active Development |
 
 ---
 
